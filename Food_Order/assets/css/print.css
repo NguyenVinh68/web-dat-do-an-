@@ -1,0 +1,49 @@
+/* Phiếu in khổ 80mm (giấy nhiệt). Trên màn hình hiện như một tờ phiếu đặt giữa trang; khi in chỉ còn nội dung phiếu. */
+@font-face { font-family: "Be Vietnam Pro"; src: url("../fonts/be-vietnam-pro-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Be Vietnam Pro"; src: url("../fonts/be-vietnam-pro-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #E8F0ED; color: #111; font: 400 13px/1.5 "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif; }
+h1, p, dl, dd, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+
+.tools { display: flex; justify-content: center; align-items: center; gap: 14px; padding: 18px; }
+.tools button {
+  min-height: 42px; padding: 0 22px; border: 2px solid #0A2F2B; border-radius: 10px;
+  background: #F4B730; color: #1B1405; font: 700 15px/1 "Be Vietnam Pro", system-ui, sans-serif; cursor: pointer; box-shadow: 0 3px 0 #0A2F2B;
+}
+.tools button:hover { background: #FFC84D; }
+.tools a { color: #08413C; font-weight: 600; text-underline-offset: 3px; }
+
+.slip { width: 80mm; max-width: calc(100% - 24px); margin: 0 auto 40px; padding: 7mm 5mm; background: #fff; box-shadow: 0 6px 24px rgba(10, 47, 43, .18); }
+.slip__head { padding-bottom: 8px; border-bottom: 2px dashed #111; text-align: center; }
+.slip__head h1 { font: 700 22px/1.2 "Be Vietnam Pro", system-ui, sans-serif; letter-spacing: .02em; }
+.slip__head p { font-size: 11px; }
+.slip__title { margin: 10px 0 6px; text-align: center; font-weight: 700; letter-spacing: .08em; }
+
+.info { display: grid; grid-template-columns: 5.4em minmax(0, 1fr); gap: 2px 8px; padding-bottom: 8px; border-bottom: 2px dashed #111; }
+.info dt { color: #444; }
+.info dd { overflow-wrap: anywhere; }
+.info .code { font-weight: 700; font-size: 15px; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.info .note { font-style: italic; }
+
+.lines { display: grid; gap: 6px; padding: 10px 0; border-bottom: 2px dashed #111; }
+.lines li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; }
+.lines__name { font-weight: 600; overflow-wrap: anywhere; }
+.lines__amt { text-align: right; font-variant-numeric: tabular-nums; }
+.lines__unit { grid-column: 1; color: #555; font-size: 11px; }
+
+.sum { display: grid; gap: 2px; padding: 8px 0; }
+.sum div { display: flex; justify-content: space-between; gap: 10px; }
+.sum dd { font-variant-numeric: tabular-nums; }
+.sum__total { margin-top: 4px; padding-top: 6px; border-top: 1px solid #111; font-size: 17px; font-weight: 700; }
+
+.pay { padding: 8px 0; border-top: 2px dashed #111; text-align: center; }
+.foot { margin-top: 4px; text-align: center; font-size: 12px; }
+
+@page { size: 80mm auto; margin: 3mm; }
+@media print {
+  body { background: #fff; }
+  .tools { display: none; }
+  .slip { width: auto; max-width: none; margin: 0; padding: 0; box-shadow: none; }
+}
