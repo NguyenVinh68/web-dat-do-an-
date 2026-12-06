@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white" alt="PHP 8.1+">
-  <img src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/MySQL%20%2F%20MariaDB-Compatible-4479A1?logo=mysql&logoColor=white" alt="MySQL or MariaDB">
   <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript">
   <img src="https://img.shields.io/badge/Responsive-yes-16866D" alt="Responsive">
 </p>
